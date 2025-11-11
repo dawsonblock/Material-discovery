@@ -1,0 +1,31 @@
+# Core dependencies
+torch>=2.0.0
+numpy>=1.21.0
+scipy>=1.7.0
+
+# Database
+sqlalchemy>=2.0.0
+
+# Configuration
+pyyaml>=6.0
+
+# CLI
+click>=8.0.0
+rich>=13.0.0
+
+# Visualization
+matplotlib>=3.5.0
+
+# Utilities
+tqdm>=4.65.0
+pandas>=1.5.0
+scikit-learn>=1.0.0
+
+# Development dependencies (optional)
+# pytest>=7.0.0
+# pytest-cov>=4.0.0
+# black>=23.0.0
+# flake8>=6.0.0
+# mypy>=1.0.0
+# jupyter>=1.0.0
+# notebook>=6.5.0
