@@ -345,7 +345,7 @@ class DisorderAnalyzer:
     
     def get_disorder_report(self, disorder_metrics: DisorderMetrics) -> str:
         """Generate human-readable disorder report"""
-        report = []
+        report: List[str] = []
         report.append(f"Total Disorder Score: {disorder_metrics.total_disorder:.3f}")
         report.append(f"  - Bond variance: {disorder_metrics.bond_variance:.3f}")
         report.append(f"  - Angle variance: {disorder_metrics.angle_variance:.3f}")

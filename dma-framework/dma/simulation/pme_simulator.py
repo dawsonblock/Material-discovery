@@ -122,7 +122,7 @@ class PMESimulator:
                 spectral_validation=spectral_validation
             )
         
-        print(f"  ✓ PASSED: J(ω) physically realizable")
+        print("  ✓ PASSED: J(ω) physically realizable")
         
         # Level 3: Full PME Simulation (seconds)
         print("\nLevel 3: PME Dynamics Simulation...")
@@ -147,7 +147,7 @@ class PMESimulator:
         print(f"  ✓ Predicted T₂ = {predicted_t2*1e6:.2f} μs")
         
         # Level 4: Synthesis Feasibility (optional)
-        synthesis_check = self._check_synthesis_feasibility(structure)
+
         
         # Final validation decision
         t2_error = abs(predicted_t2 - target_t2) / target_t2
@@ -348,7 +348,7 @@ class PMESimulator:
             popt, _ = curve_fit(exp_decay, time_valid, signal_valid, 
                                p0=[1.0, 100e-6], bounds=([0.1, 1e-9], [2.0, 1e-3]))
             return popt[1]
-        except:
+        except RuntimeError:
             # Fallback to linear fit in log space
             log_signal = np.log(signal_valid + 1e-10)
             slope, _ = np.polyfit(time_valid, log_signal, 1)

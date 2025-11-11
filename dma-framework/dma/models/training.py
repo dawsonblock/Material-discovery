@@ -50,7 +50,7 @@ class ModelTrainer:
             Training history dictionary
         """
         print(f"\n{'='*60}")
-        print(f"Training T₂ → J(ω) Regressor")
+        print("Training T₂ → J(ω) Regressor")
         print(f"{'='*60}")
         print(f"Dataset size: {len(t2_values)} samples")
         print(f"Device: {self.device}")
@@ -171,7 +171,7 @@ class ModelTrainer:
             Training history dictionary
         """
         print(f"\n{'='*60}")
-        print(f"Training Conditional VAE")
+        print("Training Conditional VAE")
         print(f"{'='*60}")
         print(f"Dataset size: {len(spectral_functions)} samples")
         print(f"Device: {self.device}")

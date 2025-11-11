@@ -138,7 +138,7 @@ def train(config, model_type, data_path, save_path, epochs, validation_split):
             plot_progress=False
         )
     
-    console.print(f"\n[green]✓ Training completed![/green]")
+    console.print("\n[green]✓ Training completed![/green]")
     console.print(f"[green]✓ Model saved to {save_path}[/green]")
 
 

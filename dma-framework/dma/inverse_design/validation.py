@@ -172,7 +172,7 @@ class AdvancedValidator:
             return []
         
         # Count elements
-        element_counts: dict[str, int] = {}
+        element_counts: Dict[str, int] = {}
         for s in species:
             element_counts[s] = element_counts.get(s, 0) + 1
         
@@ -271,9 +271,9 @@ class AdvancedValidator:
     
     def _assess_synthesis_feasibility(self, candidate: Dict[str, Any]) -> Dict[str, Any]:
         """Assess synthesis feasibility"""
-        challenges: list[str] = []
-        suggested_routes: list[str] = []
-        assessment: dict[str, Any] = {
+        challenges: List[str] = []
+        suggested_routes: List[str] = []
+        assessment: Dict[str, Any] = {
             'feasibility': 'UNKNOWN',
             'confidence': 0.5,
             'challenges': challenges,

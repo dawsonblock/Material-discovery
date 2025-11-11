@@ -126,7 +126,7 @@ class InverseDesignPipeline:
         print(f"  ✓ Generated {len(structures)} unique structures")
         
         # Step 3: Validate all candidates
-        print(f"\nStep 3: Validating candidates with PME simulator...")
+        print("\nStep 3: Validating candidates with PME simulator...")
         candidates = []
         
         with tqdm(total=len(structures), desc="Validating") as pbar:
@@ -403,7 +403,7 @@ class InverseDesignPipeline:
         num_no_go = sum(1 for c in candidates if c.validation_status == "NO-GO")
         
         print(f"\n{'='*60}")
-        print(f"VALIDATION SUMMARY:")
+        print("VALIDATION SUMMARY:")
         print(f"  GO: {num_go} candidates")
         print(f"  CAUTION: {num_caution} candidates")
         print(f"  NO-GO: {num_no_go} candidates")
@@ -411,7 +411,7 @@ class InverseDesignPipeline:
         
         if num_go > 0:
             best = candidates[0]
-            print(f"\nBEST CANDIDATE:")
+            print("\nBEST CANDIDATE:")
             print(f"  Predicted T₂: {best.predicted_t2*1e6:.2f} μs")
             print(f"  Target T₂: {best.target_t2*1e6:.2f} μs")
             print(f"  Error: {abs(best.predicted_t2 - best.target_t2)/best.target_t2*100:.1f}%")
@@ -421,7 +421,7 @@ class InverseDesignPipeline:
             
             # Structure info
             structure = best.structure
-            print(f"\n  Structure:")
+            print("\n  Structure:")
             print(f"    Composition: {self._get_composition(structure)}")
             print(f"    Atoms: {len(structure.get('positions', []))}")
     
